@@ -30,10 +30,11 @@ header {
   gap: 15px;
 }
 
-.logo {
-  font-size: 23px;
-  font-weight: bold;
-  color: #d6b46a;
+.logo img {
+  height: 65px;
+  width: auto;
+  display: block;
+  object-fit: contain;
 }
 
 nav a {
@@ -168,7 +169,10 @@ footer {
 <body>
 
 <header>
-  <div class="logo">260 Tax & Accounting</div>
+  <div class="logo">
+    <img src="260-logo.png" alt="260 Tax & Accounting">
+  </div>
+
   <nav>
     <a href="#home">Home</a>
     <a href="#services">Services</a>
