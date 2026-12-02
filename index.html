@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>260 Tax & Accounting</title>
+  <title>260 Tax & Accounting | Certified Public Accountant</title>
+  <meta name="description" content="Professional tax preparation, accounting, bookkeeping and business advisory services.">
 
   <!-- Favicon for Chrome tabs & Google Search -->
   <link rel="icon" type="image/png" href="businesscard12.1.26.png">
@@ -12,10 +13,7 @@
   <!-- Optional: Icon when saved to an iPhone/iPad home screen -->
   <link rel="apple-touch-id" href="businesscard12.1.26.png">
 </head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>260 Tax & Accounting | Tax & Accounting Services</title>
-<meta name="description" content="Professional tax preparation, accounting, bookkeeping and business advisory services.">
+
 <style>
 * {
   box-sizing: border-box;
@@ -41,12 +39,28 @@ header {
 }
 
 .logo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   color: #d6b46a;
   text-decoration: none;
-  font-size: 22px;
-  font-weight: bold;
-  letter-spacing: 0.5px;
 }
+.logo-number {
+  font-size: 46px;
+  font-weight: bold;
+  line-height: 0.9;
+  letter-spacing: -1px;
+}
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.15;
+  letter-spacing: 0.5px;
+  text-align: left;
+}
+
 
 
 nav a {
@@ -237,8 +251,15 @@ footer {
 
 <header>
   <div class="logo">
-    <a href="#home">260 Tax &amp; Accounting</a>
-  </div>
+  <a href="#home">
+    <span class="logo-number">260</span>
+    <span class="logo-text">
+      <span>Tax &amp;</span>
+      <span>Accounting</span>
+    </span>
+  </a>
+</div>
+
 
   <nav>
     <a href="#home">Home</a>
