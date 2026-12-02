@@ -40,25 +40,32 @@ header {
 
 .logo a {
   display: inline-flex;
-  align-items: center;
-  gap: 10px;
+  align-items: stretch;
+  gap: 8px;
   color: #d6b46a;
   text-decoration: none;
 }
+
 .logo-number {
   font-size: 46px;
   font-weight: bold;
-  line-height: 0.9;
+  line-height: 0.75; /* Strips Arial's invisible top/bottom font padding */
   letter-spacing: -1px;
+  display: flex;
+  align-items: center;
 }
+
 .logo-text {
   display: flex;
   flex-direction: column;
-  font-size: 24px;
+  justify-content: space-between; /* Pushes top line up and bottom line down to match 260 */
+  font-size: 20px;
   font-weight: bold;
-  line-height: 1.15;
+  line-height: 0.85; /* Tightens the text lines so their edges hit the top and bottom */
   letter-spacing: 0.5px;
   text-align: left;
+}
+align: left;
 }
 
 
